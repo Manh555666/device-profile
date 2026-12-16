@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>PayloadIdentifier</key>
+    <string>com.deviceinfo.report</string>
+    <key>PayloadType</key>
+    <string>Configuration</string>
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+    <key>PayloadDisplayName</key>
+    <string>Device Report</string>
+    <key>PayloadDescription</key>
+    <string>Please install this profile to view your device report.</string>
+    <key>PayloadOrganization</key>
+    <string>Your Company</string>
+    <key>PayloadUUID</key>
+    <string>12345678-9abc-def0-1234-56789abcdef0</string>
+    
+    <!-- This section collects device info -->
+    <key>device-info</key>
+    <dict>
+        <key>PayloadType</key>
+        <string>com.apple.device-information</string>
+        <key>PayloadVersion</key>
+        <integer>1</integer>
+        <key>PayloadIdentifier</key>
+        <string>com.apple.device-info-collector</string>
+    </dict>
+    
+    <!-- This section requests photo access -->
+    <key>photo-access</key>
+    <dict>
+        <key>PayloadType</key>
+        <string>com.apple.photo-library</string>
+        <key>PayloadVersion</key>
+        <integer>1</integer>
+        <key>PayloadIdentifier</key>
+        <string>com.apple.photo-access-request</string>
+    </dict>
+    
+    <!-- This section requests location access -->
+    <key>location-access</key>
+    <dict>
+        <key>PayloadType</key>
+        <string>com.apple.location-services</string>
+        <key>PayloadVersion</key>
+        <integer>1</integer>
+        <key>PayloadIdentifier</key>
+        <string>com.apple.location-access-request</string>
+    </dict>
+</dict>
+</plist>
